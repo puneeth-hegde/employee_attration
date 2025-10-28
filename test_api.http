@@ -1,0 +1,13 @@
+POST http://127.0.0.1:5000/predict
+Content-Type: application/json
+
+{
+    "MonthlyIncome": 2500,
+    "OverTime": "Yes",
+    "Age": 25,
+    "TotalWorkingYears": 3,
+    "JobLevel": 1,
+    "YearsAtCompany": 1,
+    "StockOptionLevel": 0,
+    "JobSatisfaction": 1
+}
